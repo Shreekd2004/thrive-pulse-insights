@@ -15,16 +15,19 @@
     "jsx": "react-jsx",
 
     /* Linting */
-    "strict": false,
+    "strict": true,
     "noUnusedLocals": false,
     "noUnusedParameters": false,
-    "noImplicitAny": false,
-    "noFallthroughCasesInSwitch": false,
+    "noImplicitAny": true,
+    "noFallthroughCasesInSwitch": true,
 
-    "baseUrl": ".",
-    "paths": {
-      "@/*": ["./src/*"]
-    }
+    // Silence TypeScript 6.x deprecation warning for now; remove this once migrated to TS7
+        "ignoreDeprecations": "6.0",
+        // Re-added baseUrl required for paths alias '@/*'
+        "baseUrl": "./",
+        "paths": {
+          "@/*": ["./src/*"]
+        }
   },
   "include": ["src"]
 }

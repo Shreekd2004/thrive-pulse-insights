@@ -28,3 +28,6 @@ export { default as SettingsPage } from "./shared/SettingsPage";
 
 // Page not found
 export { default as NotFoundPage } from "./NotFound";
+
+// Home/Landing page
+export { default as IndexPage } from "./Index.tsx";

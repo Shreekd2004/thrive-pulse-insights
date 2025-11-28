@@ -27,13 +27,13 @@ import {
   AssessmentsPage,
   NotificationsPage,
   SettingsPage,
-  NotFoundPage
+  NotFoundPage,
+  IndexPage
 } from "@/pages";
 import ReviewsPage from "@/pages/shared/ReviewsPage";
 import OneOnOnesPage from "@/pages/shared/OneOnOnesPage";
 import RecognitionPage from "@/pages/shared/RecognitionPage";
 import AnalyticsPage from "@/pages/analytics/AnalyticsPage";
-import Index from "@/pages/Index";
 
 const queryClient = new QueryClient();
 
@@ -46,7 +46,7 @@ const App = () => (
         <AuthProvider>
           <Routes>
             {/* Public routes */}
-            <Route path="/" element={<Index />} />
+            <Route path="/" element={<IndexPage />} />
             <Route path="/login" element={<LoginPage />} />
             <Route path="/unauthorized" element={<UnauthorizedPage />} />
             
